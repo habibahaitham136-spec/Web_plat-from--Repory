@@ -216,14 +216,21 @@ footer {
     <button onclick="welcomeMessage()">اضغطي للترحيب</button>
     <p id="welcome"></p>
 </div>
-
+<button onclick="showTip()">نصيحة سريعة</button>
+<p id="tip"> 
+</p>
+    
 <script>
 function welcomeMessage() {
     document.getElementById("welcome").innerHTML =
     "أهلاً بيكي في صفحة المنصات السحابية ومشاركة الملفات ❤️";
 }
-</script>
 
+function showTip() {
+  document.getElementById("tip").innerHTML =
+    "لو شغلك معتمد على أدوات Google استخدمي Google Drive، ولو على Office استخدمي OneDrive.";
+}
+    
 <section>
     <h2>عيوب المنصات السحابية</h2>
     <ul>
